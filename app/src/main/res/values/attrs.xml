@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <attr name="CustomFontFamily">
+        <enum name="Regular" value="1"/>
+        <enum name="Bold" value="2"/>
+        <enum name="Light" value="3"/>
+        <enum name="Medium" value="4"/>
+        <enum name="SemiBold" value="5"/>
+        <enum name="BoldItalic" value="6"/>
+        <enum name="Urdu" value="7"/>
+    </attr>
+
+    <declare-styleable name="CustomTextView">
+        <attr name="CustomFontFamily" />
+    </declare-styleable>
+
+</resources>

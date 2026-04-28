@@ -1,0 +1,3 @@
+rootProject.name='MVVM-Project-Structure'
+include ':app'
+include ':locationpickerlibrary'
